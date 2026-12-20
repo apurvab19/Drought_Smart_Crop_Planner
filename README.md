@@ -1,4 +1,4 @@
-# 🌾 Drought-Smart Crop Planner
+# 🌾 Drought Smart Crop Planner
 
 **AI-powered crop risk assessment for drought-aware farming decisions**
 
