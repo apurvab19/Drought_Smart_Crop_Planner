@@ -175,3 +175,16 @@ The app will open at `http://localhost:8501` in your browser.
 The **Yield Optimizer (rule engine)** makes the decision — it is deterministic, reproducible, and does not depend on an internet connection or API quota.
 
 The **Hugging Face LLM** receives the decision as context and writes a plain-language explanation for the farmer. It cannot override or change the risk level or recommendation. If the LLM is unavailable, the assessment is still fully shown.
+
+---
+
+##Screenshots
+
+<img width="959" height="430" alt="image" src="https://github.com/user-attachments/assets/e48e79b7-2472-4420-a368-6bfc749bd857" />
+
+<img width="815" height="370" alt="image" src="https://github.com/user-attachments/assets/58eca1f4-ee81-4159-93fd-e4a4e9a619ec" />
+
+<img width="959" height="432" alt="image" src="https://github.com/user-attachments/assets/471b05fa-edbb-47ba-8edc-9c071fa4f3e2" />
+
+
+
